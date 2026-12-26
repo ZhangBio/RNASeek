@@ -1,0 +1,6 @@
+name: alphagenome_jax
+mode: linear_probe
+epochs: 5
+batch_size: 8
+lr: 1e-3
+weight_decay: 0.0

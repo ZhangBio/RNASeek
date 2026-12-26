@@ -1,0 +1,4 @@
+hf_model_name: InstaDeepAI/nucleotide-transformer-500m-human-ref
+max_len: 1024
+pooling: mean
+trust_remote_code: true

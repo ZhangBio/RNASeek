@@ -1,0 +1,5 @@
+# configs/models/utrbert_3mer.yaml
+hf_model_name: multimolecule/utrbert-3mer
+max_len: 512
+pooling: mean
+trust_remote_code: false

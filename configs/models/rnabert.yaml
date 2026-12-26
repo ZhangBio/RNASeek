@@ -1,0 +1,4 @@
+hf_model_name: multimolecule/rnabert
+max_len: 440
+pooling: mean
+trust_remote_code: true

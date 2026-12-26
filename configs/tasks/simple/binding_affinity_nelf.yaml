@@ -1,0 +1,9 @@
+task_name: binding_affinity_nelf
+task_type: regression
+metric: spearman
+data:
+  task_dir: data/binding_affinity_nelf
+  alphabet: RNA
+  has_valid: true
+  seq_col: seq
+  label_col: label

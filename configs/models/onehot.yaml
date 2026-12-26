@@ -1,0 +1,5 @@
+# No-backbone baseline: one-hot tokenize A/C/G/T(U) and feed directly to chosen head.
+encoder_type: onehot_baseline
+max_len: 1024
+pooling: mean        # mean | cls (for sequence-level tasks)
+rna_to_dna: true     # convert U->T before one-hot

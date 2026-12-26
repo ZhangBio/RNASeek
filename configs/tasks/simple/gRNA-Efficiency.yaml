@@ -1,0 +1,9 @@
+task_name: gRNA-Efficiency
+task_type: regression
+metric: spearman
+data:
+  task_dir: data/gRNA-Efficiency
+  alphabet: RNA
+  has_valid: true
+  seq_col: seq
+  label_col: label

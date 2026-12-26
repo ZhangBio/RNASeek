@@ -1,0 +1,4 @@
+hf_model_name: zhihan1996/DNABERT-2-117M
+max_len: 1024
+pooling: mean
+trust_remote_code: true

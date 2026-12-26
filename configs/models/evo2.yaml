@@ -1,0 +1,8 @@
+encoder_type: evo2
+
+hf_model_name: evo2_7b_base
+
+max_len: 1024
+pooling: mean
+layer_name: blocks.28.mlp.l3
+rna_to_dna: true

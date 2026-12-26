@@ -1,0 +1,9 @@
+task_name: Binding-Affinity-GFP
+task_type: regression
+metric: spearman
+data:
+  task_dir: data/Binding-Affinity-GFP
+  alphabet: RNA
+  has_valid: true
+  seq_col: seq
+  label_col: label

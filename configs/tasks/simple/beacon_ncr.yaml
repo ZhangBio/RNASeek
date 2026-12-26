@@ -1,0 +1,10 @@
+task_name: beacon_ncr
+task_type: multiclass_cls
+metric: acc
+num_classes: 13
+data:
+  task_dir: data/beacon_ncr
+  alphabet: RNA
+  has_valid: true
+  seq_col: sequence
+  label_col: label

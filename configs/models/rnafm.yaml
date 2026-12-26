@@ -1,0 +1,4 @@
+hf_model_name: multimolecule/rnafm
+max_len: 1024
+pooling: mean
+trust_remote_code: true

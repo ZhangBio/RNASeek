@@ -1,0 +1,4 @@
+hf_model_name: multimolecule/rnaernie
+max_len: 512
+pooling: mean
+trust_remote_code: true

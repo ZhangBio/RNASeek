@@ -1,0 +1,10 @@
+task_name: beacon_iso
+task_type: regression
+metric: r2
+
+data:
+  task_dir: data/beacon_iso
+  alphabet: RNA
+  has_valid: true
+  seq_col: seq
+  label_col: proximal_isoform_proportion

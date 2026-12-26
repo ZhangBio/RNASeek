@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "benchrna"
+version = "0.1.0"
+description = "RNASeek tools for evaluating frozen sequence representations"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "scipy",
+    "numpy",
+    "pandas",
+    "pyyaml",
+    "tqdm",
+    "scikit-learn",
+    "typer",
+]
+
+[project.optional-dependencies]
+hf = ["transformers==5.1.0", "multimolecule"]
+dnabert = ["einops", "triton", "transformers==4.41.2"]
+
+[project.scripts]
+benchrna = "benchrna.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+license-files = ["third_party/nanoGPT.LICENSE"]

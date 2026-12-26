@@ -1,0 +1,9 @@
+task_name: Polyadenylation-Signal
+task_type: binary_cls
+metric: auc
+data:
+  task_dir: data/Polyadenylation-Signal
+  alphabet: RNA
+  has_valid: true
+  seq_col: seq
+  label_col: label

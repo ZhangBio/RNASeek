@@ -1,0 +1,6 @@
+# configs/models/rnamsm.yaml
+encoder_type: hf_encoder
+hf_model_name: multimolecule/rnamsm
+max_len: 1024
+pooling: mean
+trust_remote_code: false

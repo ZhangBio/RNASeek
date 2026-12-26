@@ -1,0 +1,8 @@
+encoder_type: mrnagpt
+
+ckpt_path: weights/mrna_gpt/model.pt
+vocab_file: weights/mrna_gpt/vocab.txt
+
+block_size: 1024
+pooling: mean
+rna_to_dna: false

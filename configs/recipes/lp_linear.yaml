@@ -1,0 +1,14 @@
+name: linear_probe_linear
+epochs: 10
+batch_size: 16
+lr: 5e-4
+weight_decay: 0.0
+grad_clip: 1.0
+num_workers: 0
+
+scheduler: cosine
+warmup_steps: 100
+min_lr_ratio: 0.1
+
+head_type: linear
+head_use_layernorm: true

@@ -1,0 +1,4 @@
+encoder_type: alphagenome
+max_len: 2048
+pooling: mean
+organism: human

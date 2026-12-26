@@ -1,0 +1,9 @@
+# configs/models/nuwa.yaml
+name: nuwa
+encoder_type: nuwa
+ckpt_path: weights/nuwa
+max_len: 512
+pooling: mean      # cls/mean
+kmer: 3
+stride: 1          # overlapping 3-mers
+rna_to_dna: false  # NUWA uses AUGC
